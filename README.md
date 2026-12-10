@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Chris Sun. I build the software behind student self-government. Chairman 80-1, Speaker 80-2 and Deputy 79-2 of the CK Student Council; Editor of The Autonomist." />
+<img src="assets/header.svg" width="100%" alt="Chris Sun. I build the software behind student council. 80-1 Chairman, 80-2 Speaker and 79-2 Deputy Speaker of Taipei Municipal Chien Kuo High School Student Council; Editor of The Autonomist." />
 
 <a href="https://cksc.tw"><img src="assets/links/cksc.svg" alt="Official Site of CK Student Council" /></a>
 <a href="https://github.com/CKStudentCouncil"><img src="assets/links/council.svg" alt="Student Council on GitHub" /></a>
@@ -47,16 +47,16 @@ Source: public records on [law.cksc.tw](https://law.cksc.tw).
 
 <div align="center">
 
-<a href="https://tickets.cksc.tw"><img src="assets/projects/tickets.svg" width="100%" alt="Party Night Tickets (建中舞會購票系統): ticketing for CK Party Night with QR tickets, camera check-in at the door, staff tools and scalper reports." /></a>
-<a href="https://souvenir.cksc.tw"><img src="assets/projects/souvenir.svg" width="50%" alt="Anniversary Merch Store (建中校慶紀念品訂購系統): online ordering for school anniversary merchandise, with payment and pickup tracking for staff." /></a><a href="https://cktfgpromo.cksc.tw"><img src="assets/projects/promo.svg" width="50%" alt="Partner Stores (建北特約商店官網): discounts for CK and TFG students and teachers at shops around school, Taipei Main Station and Ximen." /></a>
+<a href="https://tickets.cksc.tw"><img src="assets/projects/tickets.svg" width="100%" alt="CK Tickets (建中舞會購票系統): ticketing for CK Party Night with QR tickets, camera check-in at the door, staff tools and scalper reports." /></a>
+<a href="https://souvenir.cksc.tw"><img src="assets/projects/souvenir.svg" width="50%" alt="CK Souvenir (建中校慶紀念品訂購系統): online ordering for school anniversary souvenir, with payment and pickup tracking for staff." /></a><a href="https://cktfgpromo.cksc.tw"><img src="assets/projects/promo.svg" width="50%" alt="Partner Stores (建北特約商店官網): discounts for CK and TFG students and teachers at shops around school, Taipei Main Station and Ximen." /></a>
 <a href="https://ckapp-dev.github.io/Website/"><img src="assets/projects/ckapp.svg" width="50%" alt="CK App (建中 App): the campus app for CK students. I built its website and the admin site that posts announcements and schedules notifications." /></a><a href="https://theautonomist.github.io/Main/"><img src="assets/projects/autonomist.svg" width="50%" alt="The Autonomist (自治學人): website for the publication I edit, with articles, reader submissions and a Person of the Year poll." /></a>
 
 </div>
 
 | Project | Live | Code |
 | --- | --- | --- |
-| Party Night Tickets <sub>建中舞會購票系統</sub> | [tickets.cksc.tw](https://tickets.cksc.tw) | [CKStudentCouncil/Tickets] |
-| Anniversary Merch Store <sub>建中校慶紀念品訂購系統</sub> | [souvenir.cksc.tw](https://souvenir.cksc.tw) | [CKStudentCouncil/Souvenir](https://github.com/CKStudentCouncil/Souvenir) |
+| CK Tickets <sub>建中舞會購票系統</sub> | [tickets.cksc.tw](https://tickets.cksc.tw) | [CKStudentCouncil/Tickets] |
+| CK Souvenir <sub>建中校慶紀念品訂購系統</sub> | [souvenir.cksc.tw](https://souvenir.cksc.tw) | [CKStudentCouncil/Souvenir](https://github.com/CKStudentCouncil/Souvenir) |
 | Partner Stores <sub>建北特約商店平台</sub> | [cktfgpromo.cksc.tw](https://cktfgpromo.cksc.tw) | [CKStudentCouncil/CKSC-Promo](https://github.com/CKStudentCouncil/CKSC-Promo) |
 | CK App <sub>建中 App</sub> | [Website](https://ckapp-dev.github.io/Website/) | [App](https://github.com/CKApp-Dev/App) · [Website](https://github.com/CKApp-Dev/Website) · [Announcement admin](https://github.com/CKApp-Dev/Admin) |
 | The Autonomist <sub>自治學人</sub> | [theautonomist.github.io](https://theautonomist.github.io/Main/) | [TheAutonomist/Main](https://github.com/TheAutonomist/Main) |
