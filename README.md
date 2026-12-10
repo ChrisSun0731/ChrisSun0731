@@ -48,7 +48,7 @@ Source: public records on [law.cksc.tw](https://law.cksc.tw).
 <div align="center">
 
 <a href="https://tickets.cksc.tw"><img src="assets/projects/tickets.svg" width="100%" alt="Party Night Tickets (建中舞會購票系統): ticketing for CK Party Night with QR tickets, camera check-in at the door, staff tools and scalper reports." /></a>
-<a href="https://souvenir.cksc.tw"><img src="assets/projects/souvenir.svg" width="50%" alt="Anniversary Merch Store (建中校慶紀念品訂購系統): online ordering for school anniversary merchandise, with payment and pickup tracking for staff." /></a><a href="https://cktfgpromo.cksc.tw"><img src="assets/projects/promo.svg" width="50%" alt="Partner Stores (建北特約商店平台): discounts for CK and TFG students and teachers at shops around school, Taipei Main Station and Ximen." /></a>
+<a href="https://souvenir.cksc.tw"><img src="assets/projects/souvenir.svg" width="50%" alt="Anniversary Merch Store (建中校慶紀念品訂購系統): online ordering for school anniversary merchandise, with payment and pickup tracking for staff." /></a><a href="https://cktfgpromo.cksc.tw"><img src="assets/projects/promo.svg" width="50%" alt="Partner Stores (建北特約商店官網): discounts for CK and TFG students and teachers at shops around school, Taipei Main Station and Ximen." /></a>
 <a href="https://ckapp-dev.github.io/Website/"><img src="assets/projects/ckapp.svg" width="50%" alt="CK App (建中 App): the campus app for CK students. I built its website and the admin site that posts announcements and schedules notifications." /></a><a href="https://theautonomist.github.io/Main/"><img src="assets/projects/autonomist.svg" width="50%" alt="The Autonomist (自治學人): website for the publication I edit, with articles, reader submissions and a Person of the Year poll." /></a>
 
 </div>
