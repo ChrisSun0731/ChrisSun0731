@@ -1,0 +1,47 @@
+name: Refresh profile charts
+
+on:
+  schedule:
+    - cron: "17 18 * * *" # 02:17 in Taipei
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - data/profile.json
+      - scripts/**
+      - .github/workflows/profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-charts
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch contributions and languages
+        run: node scripts/fetch.mjs
+        env:
+          # Optional: a fine-grained token with read access to the private
+          # Tickets repo, saved as the PROFILE_TOKEN secret, adds its languages.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+      - name: Draw charts
+        run: node scripts/build.mjs
+      - name: Commit if anything changed
+        run: |
+          git add data assets
+          if git diff --cached --quiet; then
+            echo "Charts are up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile charts"
+          git push

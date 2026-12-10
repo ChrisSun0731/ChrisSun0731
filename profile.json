@@ -1,0 +1,289 @@
+{
+  "name": "Chris Sun",
+  "initials": "CS",
+  "login": "ChrisSun0731",
+  "eyebrow": "CHIEN KUO HIGH SCHOOL · TAIPEI",
+  "tagline": "I build the software behind student self-government.",
+  "links": [
+    {
+      "id": "cksc",
+      "label": "Official Site of CK Student Council",
+      "icon": "globe",
+      "url": "https://cksc.tw"
+    },
+    {
+      "id": "council",
+      "label": "Student Council on GitHub",
+      "icon": "github",
+      "url": "https://github.com/CKStudentCouncil"
+    },
+    {
+      "id": "ckapp",
+      "label": "CK App on GitHub",
+      "icon": "github",
+      "url": "https://github.com/CKApp-Dev"
+    },
+    {
+      "id": "autonomist",
+      "label": "The Autonomist",
+      "icon": "paper",
+      "url": "https://theautonomist.github.io/Main/"
+    }
+  ],
+  "terms": {
+    "axisStart": "2025-02-01",
+    "axisEnd": "2026-12-31",
+    "semesters": [
+      {
+        "code": "79-2",
+        "start": "2025-02-01",
+        "end": "2025-08-01"
+      },
+      {
+        "code": "80-1",
+        "start": "2025-08-01",
+        "end": "2026-02-01"
+      },
+      {
+        "code": "80-2",
+        "start": "2026-02-01",
+        "end": "2026-08-01"
+      },
+      {
+        "code": "81-1",
+        "start": "2026-08-01",
+        "end": "2027-02-01"
+      }
+    ],
+    "lanes": [
+      {
+        "id": "assembly",
+        "label": "Student Assembly",
+        "sub": "Legislative",
+        "color": "blue"
+      },
+      {
+        "id": "executive",
+        "label": "Executive",
+        "sub": "Student Council",
+        "color": "orange"
+      },
+      {
+        "id": "press",
+        "label": "The Autonomist",
+        "sub": "Press",
+        "color": "aqua"
+      }
+    ],
+    "roles": [
+      {
+        "lane": "assembly",
+        "title": "Deputy",
+        "term": "79-2",
+        "start": "2025-02-01",
+        "end": "2025-08-01"
+      },
+      {
+        "lane": "executive",
+        "title": "Chairman (President)",
+        "term": "80-1",
+        "start": "2025-08-01",
+        "end": "2026-02-01"
+      },
+      {
+        "lane": "assembly",
+        "title": "Speaker",
+        "term": "80-2",
+        "start": "2026-02-01",
+        "end": "2026-08-01"
+      },
+      {
+        "lane": "press",
+        "title": "Editor",
+        "term": "now",
+        "start": null,
+        "end": null
+      }
+    ]
+  },
+  "chairmanDocuments": {
+    "term": "80-1",
+    "period": "Aug 2025 – Jan 2026",
+    "source": "https://law.cksc.tw",
+    "types": [
+      {
+        "id": "orders",
+        "label": "Orders",
+        "zh": "命令",
+        "color": "blue"
+      },
+      {
+        "id": "letters",
+        "label": "Letters",
+        "zh": "函",
+        "color": "orange"
+      },
+      {
+        "id": "announcements",
+        "label": "Announcements",
+        "zh": "公告",
+        "color": "aqua"
+      },
+      {
+        "id": "meetings",
+        "label": "Meeting notices & minutes",
+        "zh": "開會通知、會議記錄",
+        "color": "yellow"
+      }
+    ],
+    "months": [
+      {
+        "label": "Aug",
+        "year": "2025",
+        "orders": 2,
+        "letters": 2,
+        "announcements": 0,
+        "meetings": 0
+      },
+      {
+        "label": "Sep",
+        "year": "2025",
+        "orders": 7,
+        "letters": 7,
+        "announcements": 2,
+        "meetings": 0
+      },
+      {
+        "label": "Oct",
+        "year": "2025",
+        "orders": 6,
+        "letters": 3,
+        "announcements": 0,
+        "meetings": 2
+      },
+      {
+        "label": "Nov",
+        "year": "2025",
+        "orders": 1,
+        "letters": 2,
+        "announcements": 1,
+        "meetings": 0
+      },
+      {
+        "label": "Dec",
+        "year": "2025",
+        "orders": 4,
+        "letters": 5,
+        "announcements": 0,
+        "meetings": 1
+      },
+      {
+        "label": "Jan",
+        "year": "2026",
+        "orders": 1,
+        "letters": 2,
+        "announcements": 3,
+        "meetings": 1
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "tickets",
+      "group": "Student Council",
+      "title": "Party Night Tickets",
+      "zh": "建中舞會購票系統",
+      "description": "Ticketing for CK Party Night: QR tickets, camera check-in at the door, staff tools and scalper reports.",
+      "chips": [
+        "QR tickets",
+        "Door check-in",
+        "Staff tools",
+        "Scalper reports"
+      ],
+      "url": "https://tickets.cksc.tw",
+      "repo": null,
+      "stack": [
+        "Firebase"
+      ],
+      "accent": "blue"
+    },
+    {
+      "id": "souvenir",
+      "group": "Student Council",
+      "title": "Anniversary Merch Store",
+      "zh": "建中校慶紀念品訂購系統",
+      "description": "Online ordering for school anniversary merchandise, with payment and pickup tracking for staff.",
+      "url": "https://souvenir.cksc.tw",
+      "repo": "CKStudentCouncil/Souvenir",
+      "stack": [
+        "Vue",
+        "Quasar",
+        "Firebase"
+      ],
+      "accent": "orange"
+    },
+    {
+      "id": "promo",
+      "group": "Student Council",
+      "title": "Partner Stores",
+      "zh": "建北特約商店平台",
+      "description": "Discounts for CK and TFG students and teachers at shops around school, Taipei Main Station and Ximen.",
+      "url": "https://cktfgpromo.cksc.tw",
+      "repo": "CKStudentCouncil/CKSC-Promo",
+      "stack": [
+        "Vue",
+        "Quasar",
+        "TypeScript"
+      ],
+      "accent": "aqua"
+    },
+    {
+      "id": "ckapp",
+      "group": "Campus life",
+      "title": "CK App",
+      "zh": "建中 App",
+      "description": "The campus app for CK students. I built its website and the admin site that posts announcements and schedules notifications.",
+      "url": "https://ckapp-dev.github.io/Website/",
+      "repo": "CKApp-Dev/App",
+      "extraLinks": [
+        {
+          "label": "Website",
+          "url": "https://github.com/CKApp-Dev/Website"
+        },
+        {
+          "label": "Announcement admin",
+          "url": "https://github.com/CKApp-Dev/Admin"
+        }
+      ],
+      "stack": [
+        "Quasar",
+        "React",
+        "Firebase"
+      ],
+      "accent": "blue"
+    },
+    {
+      "id": "autonomist",
+      "group": "Campus life",
+      "title": "The Autonomist",
+      "zh": "自治學人",
+      "description": "Website for the publication I edit: articles, reader submissions and a Person of the Year poll.",
+      "url": "https://theautonomist.github.io/Main/",
+      "repo": "TheAutonomist/Main",
+      "stack": [
+        "Vue",
+        "Quasar",
+        "Firebase"
+      ],
+      "accent": "violet"
+    }
+  ],
+  "languageRepos": [
+    "CKStudentCouncil/Tickets",
+    "CKStudentCouncil/Souvenir",
+    "CKStudentCouncil/CKSC-Promo",
+    "CKApp-Dev/Website",
+    "CKApp-Dev/Admin",
+    "TheAutonomist/Main"
+  ]
+}
