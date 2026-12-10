@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="268" viewBox="0 0 440 268" role="img" aria-labelledby="title desc">
-<title id="title">CK App (建中 App)</title>
+<title id="title">CK App (CK App)</title>
 <desc id="desc">The campus app for CK students. I built its website and the admin site that posts announcements and schedules notifications. https://ckapp-dev.github.io/Website/</desc>
 <style>
 text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;fill:#f1f5f9}
@@ -25,7 +25,7 @@ text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Hel
 <g class="pop"><rect x="28" y="28" width="40" height="40" rx="11" fill="#338ced" fill-opacity=".14" stroke="#338ced" stroke-opacity=".45"/>
 <g transform="translate(37 37) scale(0.9166666666666666)" fill="none" stroke="#93c5fd" stroke-width="1.8545454545454545" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></g></g>
 <text x="82" y="46" font-size="18" font-weight="700" class="rise" style="animation-delay:0.1s">CK App</text>
-<text x="82" y="66" font-size="12.5" class="i2 rise" style="animation-delay:0.15s">建中 App</text>
+<text x="82" y="66" font-size="12.5" class="i2 rise" style="animation-delay:0.15s">CK App</text>
 <g class="rise" style="animation-delay:0.25s"><text x="28" y="102" font-size="13.5" class="ib">The campus app for CK students. I built its website and the</text>
 <text x="28" y="121" font-size="13.5" class="ib">admin site that posts announcements and schedules</text>
 <text x="28" y="140" font-size="13.5" class="ib">notifications.</text></g>
