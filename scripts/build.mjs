@@ -149,7 +149,7 @@ function header() {
   const cx = 730, cy = 150, R = 104;
   const nodes = [
     { label: "Tickets", icon: "ticket" },
-    { label: "Merch", icon: "bag" },
+    { label: "Souvenir", icon: "bag" },
     { label: "Partners", icon: "pin" },
     { label: "CK App", icon: "phone" },
     { label: "Autonomist", icon: "paper" },
@@ -240,7 +240,7 @@ ${sats}`;
     w: W,
     h: H,
     title: `${profile.name}: ${profile.tagline}`,
-    desc: "Animated banner. Roles: Chairman 80-1, Speaker 80-2, Deputy 79-2 of the CK Student Council, Editor of The Autonomist. A diagram links Chris to five projects: Tickets, Merch, Partners, CK App and The Autonomist.",
+    desc: "Animated banner. Roles: Chairman 80-1, Speaker 80-2, Deputy 79-2 of the CK Student Council, Editor of The Autonomist. A diagram links Chris to five projects: Tickets, Souvenir, Partners, CK App and The Autonomist.",
     css,
     defs,
     body,

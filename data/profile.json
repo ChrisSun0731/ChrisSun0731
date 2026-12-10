@@ -3,7 +3,7 @@
   "initials": "CS",
   "login": "ChrisSun0731",
   "eyebrow": "CHIEN KUO HIGH SCHOOL · TAIPEI",
-  "tagline": "I build the software behind student self-government.",
+  "tagline": "I build the software behind student council.",
   "links": [
     {
       "id": "cksc",
@@ -191,7 +191,7 @@
     {
       "id": "tickets",
       "group": "Student Council",
-      "title": "Party Night Tickets",
+      "title": "CK Tickets",
       "zh": "建中舞會購票系統",
       "description": "Ticketing for CK Party Night: QR tickets, camera check-in at the door, staff tools and scalper reports.",
       "chips": [
@@ -210,9 +210,9 @@
     {
       "id": "souvenir",
       "group": "Student Council",
-      "title": "Anniversary Merch Store",
+      "title": "CK Souvenir",
       "zh": "建中校慶紀念品訂購系統",
-      "description": "Online ordering for school anniversary merchandise, with payment and pickup tracking for staff.",
+      "description": "Online ordering for school anniversary souvenirs, with payment and pickup tracking for staff.",
       "url": "https://souvenir.cksc.tw",
       "repo": "CKStudentCouncil/Souvenir",
       "stack": [
@@ -226,7 +226,7 @@
       "id": "promo",
       "group": "Student Council",
       "title": "Partner Stores",
-      "zh": "建北特約商店平台",
+      "zh": "建北特約商店官網",
       "description": "Discounts for CK and TFG students and teachers at shops around school, Taipei Main Station and Ximen.",
       "url": "https://cktfgpromo.cksc.tw",
       "repo": "CKStudentCouncil/CKSC-Promo",
@@ -241,7 +241,7 @@
       "id": "ckapp",
       "group": "Campus life",
       "title": "CK App",
-      "zh": "建中 App",
+      "zh": "CK App",
       "description": "The campus app for CK students. I built its website and the admin site that posts announcements and schedules notifications.",
       "url": "https://ckapp-dev.github.io/Website/",
       "repo": "CKApp-Dev/App",
