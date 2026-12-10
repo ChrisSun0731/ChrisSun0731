@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="316" viewBox="0 0 880 316" role="img" aria-labelledby="title desc">
+<title id="title">Official documents issued as Chairman, term 80-1</title>
+<desc id="desc">52 documents in term 80-1 (Aug 2025 – Jan 2026). By type: Orders 21, Letters 21, Announcements 6, Meeting notices &amp; minutes 4. By month: Aug 2025 4, Sep 2025 16, Oct 2025 11, Nov 2025 4, Dec 2025 10, Jan 2026 7.</desc>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;fill:#f1f5f9}
+.mono{font-family:ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace}
+.i2{fill:#94a3b8}.i3{fill:#64748b}.ib{fill:#cbd5e1}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.fade{animation:fade .9s ease both}
+.gx{transform-box:fill-box;transform-origin:0 50%;animation:gx 1.1s cubic-bezier(.2,.7,.2,1) both}
+.gy{transform-box:fill-box;transform-origin:50% 100%;animation:gy 1.1s cubic-bezier(.2,.7,.2,1) both}
+.pop{transform-box:fill-box;transform-origin:50% 50%;animation:pop .45s cubic-bezier(.2,.7,.3,1.3) both}
+.draw{animation:draw 1s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes gx{from{transform:scaleX(0)}}
+@keyframes gy{from{transform:scaleY(0)}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes draw{from{stroke-dashoffset:var(--len,100)}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none}}</style>
+<defs></defs>
+<rect x="6.5" y="6.5" width="867" height="303" rx="14" fill="#0f172a" stroke="#243049"/>
+<text x="30" y="42" font-size="17" font-weight="650">Official documents issued as Chairman</text>
+<text x="30" y="63" font-size="12.5" class="i2">Term 80-1 · Aug 2025 – Jan 2026 · by month and type</text>
+<text x="28" y="146" font-size="60" font-weight="700" letter-spacing="-1" class="rise" style="animation-delay:0.2s">52</text>
+<text x="30" y="170" font-size="13" class="i2 rise" style="animation-delay:0.3s">documents signed and published</text>
+<g class="rise" style="animation-delay:0.5s"><rect x="30" y="190" width="11" height="11" rx="2.5" fill="#338ced"/>
+<text x="50" y="200" font-size="13" class="ib">Orders</text>
+<text x="318" y="200" text-anchor="end" font-size="13" font-weight="600" style="font-variant-numeric:tabular-nums">21</text></g>
+<g class="rise" style="animation-delay:0.6s"><rect x="30" y="214" width="11" height="11" rx="2.5" fill="#e76624"/>
+<text x="50" y="224" font-size="13" class="ib">Letters</text>
+<text x="318" y="224" text-anchor="end" font-size="13" font-weight="600" style="font-variant-numeric:tabular-nums">21</text></g>
+<g class="rise" style="animation-delay:0.7s"><rect x="30" y="238" width="11" height="11" rx="2.5" fill="#00a888"/>
+<text x="50" y="248" font-size="13" class="ib">Announcements</text>
+<text x="318" y="248" text-anchor="end" font-size="13" font-weight="600" style="font-variant-numeric:tabular-nums">6</text></g>
+<g class="rise" style="animation-delay:0.8s"><rect x="30" y="262" width="11" height="11" rx="2.5" fill="#d28e05"/>
+<text x="50" y="272" font-size="13" class="ib">Meeting notices &amp; minutes</text>
+<text x="318" y="272" text-anchor="end" font-size="13" font-weight="600" style="font-variant-numeric:tabular-nums">4</text></g>
+<text x="30" y="296" font-size="11.5" class="i3">Source: public records on law.cksc.tw</text>
+<line x1="400" y1="248" x2="846" y2="248" stroke="#334155"/><text x="392" y="252" text-anchor="end" font-size="11" class="mono i3">0</text>
+<line x1="400" y1="210.5" x2="846" y2="210.5" stroke="#1e293b"/><text x="392" y="214.5" text-anchor="end" font-size="11" class="mono i3">5</text>
+<line x1="400" y1="173" x2="846" y2="173" stroke="#1e293b"/><text x="392" y="177" text-anchor="end" font-size="11" class="mono i3">10</text>
+<line x1="400" y1="135.5" x2="846" y2="135.5" stroke="#1e293b"/><text x="392" y="139.5" text-anchor="end" font-size="11" class="mono i3">15</text>
+<line x1="400" y1="98" x2="846" y2="98" stroke="#1e293b"/><text x="392" y="102" text-anchor="end" font-size="11" class="mono i3">20</text>
+<g class="gy" style="animation-delay:0.35s"><rect x="425.2" y="235" width="24" height="13" fill="#338ced"/><path d="M425.2 233V222Q425.2 218 429.2 218H445.2Q449.2 218 449.2 222V233Z" fill="#e76624"/></g>
+<text x="437.2" y="210" text-anchor="middle" font-size="12" font-weight="600" class="fade" style="animation-delay:1.1s">4</text>
+<text x="437.2" y="267" text-anchor="middle" font-size="12" class="i2">Aug</text>
+<text x="437.2" y="283" text-anchor="middle" font-size="11" class="mono i3">2025</text>
+<g class="gy" style="animation-delay:0.47s"><rect x="499.5" y="197.5" width="24" height="50.5" fill="#338ced"/><rect x="499.5" y="145" width="24" height="50.5" fill="#e76624"/><path d="M499.5 143V132Q499.5 128 503.5 128H519.5Q523.5 128 523.5 132V143Z" fill="#00a888"/></g>
+<text x="511.5" y="120" text-anchor="middle" font-size="12" font-weight="600" class="fade" style="animation-delay:1.22s">16</text>
+<text x="511.5" y="267" text-anchor="middle" font-size="12" class="i2">Sep</text>
+
+<g class="gy" style="animation-delay:0.59s"><rect x="573.8" y="205" width="24" height="43" fill="#338ced"/><rect x="573.8" y="182.5" width="24" height="20.5" fill="#e76624"/><path d="M573.8 180.5V169.5Q573.8 165.5 577.8 165.5H593.8Q597.8 165.5 597.8 169.5V180.5Z" fill="#d28e05"/></g>
+<text x="585.8" y="157.5" text-anchor="middle" font-size="12" font-weight="600" class="fade" style="animation-delay:1.34s">11</text>
+<text x="585.8" y="267" text-anchor="middle" font-size="12" class="i2">Oct</text>
+
+<g class="gy" style="animation-delay:0.71s"><rect x="648.2" y="242.5" width="24" height="5.5" fill="#338ced"/><rect x="648.2" y="227.5" width="24" height="13" fill="#e76624"/><path d="M648.2 225.5V222Q648.2 218 652.2 218H668.2Q672.2 218 672.2 222V225.5Z" fill="#00a888"/></g>
+<text x="660.2" y="210" text-anchor="middle" font-size="12" font-weight="600" class="fade" style="animation-delay:1.46s">4</text>
+<text x="660.2" y="267" text-anchor="middle" font-size="12" class="i2">Nov</text>
+
+<g class="gy" style="animation-delay:0.83s"><rect x="722.5" y="220" width="24" height="28" fill="#338ced"/><rect x="722.5" y="182.5" width="24" height="35.5" fill="#e76624"/><path d="M722.5 180.5V177Q722.5 173 726.5 173H742.5Q746.5 173 746.5 177V180.5Z" fill="#d28e05"/></g>
+<text x="734.5" y="165" text-anchor="middle" font-size="12" font-weight="600" class="fade" style="animation-delay:1.58s">10</text>
+<text x="734.5" y="267" text-anchor="middle" font-size="12" class="i2">Dec</text>
+
+<g class="gy" style="animation-delay:0.95s"><rect x="796.8" y="242.5" width="24" height="5.5" fill="#338ced"/><rect x="796.8" y="227.5" width="24" height="13" fill="#e76624"/><rect x="796.8" y="205" width="24" height="20.5" fill="#00a888"/><path d="M796.8 203V199.5Q796.8 195.5 800.8 195.5H816.8Q820.8 195.5 820.8 199.5V203Z" fill="#d28e05"/></g>
+<text x="808.8" y="187.5" text-anchor="middle" font-size="12" font-weight="600" class="fade" style="animation-delay:1.7s">7</text>
+<text x="808.8" y="267" text-anchor="middle" font-size="12" class="i2">Jan</text>
+<text x="808.8" y="283" text-anchor="middle" font-size="11" class="mono i3">2026</text>
+</svg>
