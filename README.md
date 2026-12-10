@@ -55,7 +55,7 @@ Source: public records on [law.cksc.tw](https://law.cksc.tw).
 
 | Project | Live | Code |
 | --- | --- | --- |
-| CK Tickets <sub>建中舞會購票系統</sub> | [tickets.cksc.tw](https://tickets.cksc.tw) | [CKStudentCouncil/Tickets] |
+| CK Tickets <sub>建中舞會購票系統</sub> | [tickets.cksc.tw](https://tickets.cksc.tw) | [CKStudentCouncil/Tickets](https://github.com/CKStudentCouncil/Tickets) |
 | CK Souvenir <sub>建中校慶紀念品訂購系統</sub> | [souvenir.cksc.tw](https://souvenir.cksc.tw) | [CKStudentCouncil/Souvenir](https://github.com/CKStudentCouncil/Souvenir) |
 | Partner Stores <sub>建北特約商店平台</sub> | [cktfgpromo.cksc.tw](https://cktfgpromo.cksc.tw) | [CKStudentCouncil/CKSC-Promo](https://github.com/CKStudentCouncil/CKSC-Promo) |
 | CK App <sub>建中 App</sub> | [Website](https://ckapp-dev.github.io/Website/) | [App](https://github.com/CKApp-Dev/App) · [Website](https://github.com/CKApp-Dev/Website) · [Announcement admin](https://github.com/CKApp-Dev/Admin) |
