@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="268" viewBox="0 0 440 268" role="img" aria-labelledby="title desc">
+<title id="title">CK App (建中 App)</title>
+<desc id="desc">The campus app for CK students. I built its website and the admin site that posts announcements and schedules notifications. https://ckapp-dev.github.io/Website/</desc>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;fill:#f1f5f9}
+.mono{font-family:ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace}
+.i2{fill:#94a3b8}.i3{fill:#64748b}.ib{fill:#cbd5e1}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.fade{animation:fade .9s ease both}
+.gx{transform-box:fill-box;transform-origin:0 50%;animation:gx 1.1s cubic-bezier(.2,.7,.2,1) both}
+.gy{transform-box:fill-box;transform-origin:50% 100%;animation:gy 1.1s cubic-bezier(.2,.7,.2,1) both}
+.pop{transform-box:fill-box;transform-origin:50% 50%;animation:pop .45s cubic-bezier(.2,.7,.3,1.3) both}
+.draw{animation:draw 1s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes gx{from{transform:scaleX(0)}}
+@keyframes gy{from{transform:scaleY(0)}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+@keyframes draw{from{stroke-dashoffset:var(--len,100)}to{stroke-dashoffset:0}}
+.nt{animation:nt 6.5s cubic-bezier(.2,.7,.2,1) infinite both}
+@keyframes nt{0%{opacity:0;transform:translateX(36px)}10%,84%{opacity:1;transform:none}94%,100%{opacity:0;transform:none}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none}}</style>
+<defs><radialGradient id="glow" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#338ced" stop-opacity=".18"/><stop offset="1" stop-color="#338ced" stop-opacity="0"/></radialGradient>
+<linearGradient id="appG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<rect x="6.5" y="6.5" width="427" height="255" rx="14" fill="#0f172a" stroke="#243049"/><rect x="6" y="6" width="428" height="256" rx="14" fill="url(#glow)"/>
+<g class="pop"><rect x="28" y="28" width="40" height="40" rx="11" fill="#338ced" fill-opacity=".14" stroke="#338ced" stroke-opacity=".45"/>
+<g transform="translate(37 37) scale(0.9166666666666666)" fill="none" stroke="#93c5fd" stroke-width="1.8545454545454545" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></g></g>
+<text x="82" y="46" font-size="18" font-weight="700" class="rise" style="animation-delay:0.1s">CK App</text>
+<text x="82" y="66" font-size="12.5" class="i2 rise" style="animation-delay:0.15s">建中 App</text>
+<g class="rise" style="animation-delay:0.25s"><text x="28" y="102" font-size="13.5" class="ib">The campus app for CK students. I built its website and the</text>
+<text x="28" y="121" font-size="13.5" class="ib">admin site that posts announcements and schedules</text>
+<text x="28" y="140" font-size="13.5" class="ib">notifications.</text></g>
+<g class="nt" style="animation-delay:0.3s"><rect x="40" y="169" width="360" height="26" rx="8" fill="#131d33" stroke="#243049"/>
+<rect x="46" y="174" width="16" height="16" rx="4.5" fill="url(#appG)"/>
+<g transform="translate(48.5 176.5) scale(0.4583333333333333)" fill="none" stroke="#fff" stroke-width="3.4909090909090916" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></g>
+<text x="72" y="186" font-size="12" font-weight="500">New announcement posted</text>
+<text x="390" y="186" text-anchor="end" font-size="10.5" class="mono i3">now</text></g>
+<g class="nt" style="animation-delay:1s"><rect x="40" y="199" width="360" height="26" rx="8" fill="#131d33" stroke="#243049"/>
+<rect x="46" y="204" width="16" height="16" rx="4.5" fill="url(#appG)"/>
+<g transform="translate(48.5 206.5) scale(0.4583333333333333)" fill="none" stroke="#fff" stroke-width="3.4909090909090916" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g>
+<text x="72" y="216" font-size="12" font-weight="500">Notification scheduled</text>
+<text x="390" y="216" text-anchor="end" font-size="10.5" class="mono i3">07:30</text></g>
+<text x="28" y="242" font-size="12" class="mono i2">ckapp-dev.github.io/Website ↗</text>
+<text x="412" y="242" text-anchor="end" font-size="12" class="i3">Quasar · React · Firebase</text>
+</svg>
